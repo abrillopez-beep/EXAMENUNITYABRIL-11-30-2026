@@ -15,6 +15,8 @@ public class EnemyController : MonoBehaviour
 
     private Rigidbody playerRigidbody;
 
+    private bool dead;
+
     private void Start()
     {
         thisRB = GetComponent<Rigidbody>();
@@ -36,6 +38,7 @@ public class EnemyController : MonoBehaviour
         thisAnimator.enabled = false;
         thiscollider.enabled = false;
         transform.GetComponentInChildren<Rigidbody>().isKinematic = false;
+        dead = true;
         this.GetComponent<EnemyController>().enabled = false;
     }
 
